@@ -1,5 +1,5 @@
 {
-  "version": "04b852af606259c6",
+  "version": "9c1daebd79c7c0b0",
   "base": "/meh450-viewer/",
   "files": {
     "Frequenzweiche/MEH450_Einbau_P2.zip": {
@@ -453,22 +453,22 @@
       "gzip_bytes": 719
     },
     "Lautsprecher_3D/simulation-4ohm.html": {
-      "source_sha256": "d82f2e2044e42d60d12bfd403c5938ffeb13a0c3b5ed1162cc6e5d357f8a146a",
-      "served_sha256": "062725cb655dd27b72adb204c4eef8d80135ea623d7f859bcdfa9682f0fa30f6",
+      "source_sha256": "ef5b4830ae4ea95fc7393b5764d87679de64186a436985d598be5f931261daa2",
+      "served_sha256": "80edb3b5fa4ef53c0cb963bdb6022b64d8e47afa5c0e51d2e4c20f344c7dbf03",
       "bytes": 940614,
-      "gzip_bytes": 376002
+      "gzip_bytes": 376012
     },
     "Lautsprecher_3D/simulation-aktiv.html": {
-      "source_sha256": "ac4030c62cb4c0923e642e83c18d06b59f884e1580bdb84a3dfadfbdcf6bd1c2",
-      "served_sha256": "e4bedfb9d987fd2f962740a347b9b28bbd39bfeec6046bef2786cf7d64d0784f",
-      "bytes": 934471,
-      "gzip_bytes": 374366
+      "source_sha256": "d4fa05e5fe35bbd6951c2e8bb51ecafd1e407d84562c6f0528bc876a3240d2aa",
+      "served_sha256": "02374941b6de46b1e744d57895743272bc196a55764e610f10bc2783fc96ad12",
+      "bytes": 903708,
+      "gzip_bytes": 369026
     },
     "Lautsprecher_3D/simulation.html": {
-      "source_sha256": "9f212dd00077f7d04d47dea368ec92c9aaf0ac3838a173412d7741ebe0a5d445",
-      "served_sha256": "69c653374b2b23d5ca9be843485fa5221ec25cca9294a9a34821b8f6fb131223",
+      "source_sha256": "cdc8fbf29b97c40a40f539342a8c23ed5a86b30dd4d8f79322e81f67e02b5d74",
+      "served_sha256": "8dc27d5251607ebd5a992ad5784a35c381153d4dd85acb26f827f39514e73e48",
       "bytes": 940589,
-      "gzip_bytes": 375981
+      "gzip_bytes": 375988
     },
     "Lautsprecher_3D/sockel.js": {
       "source_sha256": "2deb59e7af078c155c17c274878fe92ce55905ddc7ae20bd1e15e33e2841695e",
@@ -597,5 +597,5 @@
       "gzip_bytes": 3226
     }
   },
-  "encrypted_bytes": 331335724
+  "encrypted_bytes": 331330401
 }
