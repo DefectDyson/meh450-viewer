@@ -3,8 +3,8 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_plate_amp_fix_20261027",
-  "browser_checks": "Viewer source checked locally (headless Firefox) before encryption: active variant without terminal, plate amp materials and adapter cover cut-out; live version check after push.",
+  "status": "live_hlb9018_aktiv_20261130",
+  "browser_checks": "Viewer source checked headless (Chromium, CDP) before encryption: active variant shows the hlb9 no. 18 horn, drivers moved, old front cutout hidden; encrypted release checked locally behind the password screen (login, active variant, no errors); live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
@@ -12,5 +12,6 @@
   "source_folder": "/",
   "workflow_run": null,
   "mobile_checks": "This UI/default revision not separately retested on mobile",
-  "content_revision": "1ffc569ac6d722e6"
+  "content_revision": "1ffc569ac6d722e6",
+  "version": "04b852af606259c6"
 }
