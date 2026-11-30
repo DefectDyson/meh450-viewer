@@ -1,5 +1,5 @@
 {
-  "version": "e913d47aabdab6a6",
+  "version": "7b90135f37b96b2c",
   "base": "/meh450-viewer/",
   "files": {
     "Frequenzweiche/MEH450_Einbau_P2.zip": {
@@ -249,10 +249,10 @@
       "gzip_bytes": 16152294
     },
     "Lautsprecher_3D/aktiv.js": {
-      "source_sha256": "d5c47c97607d9c54cc0adcf5ae156d9d4a42385ff00df91a6d60bc309750219f",
-      "served_sha256": "d5c47c97607d9c54cc0adcf5ae156d9d4a42385ff00df91a6d60bc309750219f",
-      "bytes": 13847,
-      "gzip_bytes": 5282
+      "source_sha256": "433a6e8704336e9e4fa53b0848540b87775cbf8fd34b0920a5ad267e7af16a3f",
+      "served_sha256": "433a6e8704336e9e4fa53b0848540b87775cbf8fd34b0920a5ad267e7af16a3f",
+      "bytes": 13903,
+      "gzip_bytes": 5312
     },
     "Lautsprecher_3D/bass-driver.js": {
       "source_sha256": "347bcb5bbfbca394483289a41f8825790dca26f3e3f6470253f66dc47b0df7f3",
@@ -327,16 +327,16 @@
       "gzip_bytes": 3805
     },
     "Lautsprecher_3D/index.html": {
-      "source_sha256": "25f8f9a3c74d9645ed8a2b87e34efc97c58699c33ab5f944661d7a26297fcfce",
-      "served_sha256": "d56a7d19c1dca953c6e99faacbec7a064fba10d61969e6dcd7bfc677a58affbf",
+      "source_sha256": "23575f39f7dceb1d871c4d5d92b56cd4e85b0d3c6a78b83a7d6c8bcd474c2a91",
+      "served_sha256": "6ab83b5283c2846c349b05c1e87aa58551c26f961712b184bf86c6dfcfc3934e",
       "bytes": 35166,
-      "gzip_bytes": 15714
+      "gzip_bytes": 15713
     },
     "Lautsprecher_3D/innenleben-aktiv.js": {
-      "source_sha256": "47876e1bd9de1e2b09d8518a1ef42021038cffb6675ebe83c39f182e1093d6ae",
-      "served_sha256": "47876e1bd9de1e2b09d8518a1ef42021038cffb6675ebe83c39f182e1093d6ae",
+      "source_sha256": "e30ee4cd37142396e2ecb5cc4ab2c01ee1572fabf7bf6a4ab43f5a12622b537b",
+      "served_sha256": "e30ee4cd37142396e2ecb5cc4ab2c01ee1572fabf7bf6a4ab43f5a12622b537b",
       "bytes": 2515369,
-      "gzip_bytes": 868600
+      "gzip_bytes": 868637
     },
     "Lautsprecher_3D/innenleben.js": {
       "source_sha256": "6cfdc1f8098a11ad161c70f88ad51ebe624a790876e3fb27fcec70567e1be206",
@@ -579,10 +579,10 @@
       "gzip_bytes": 17746
     },
     "Lautsprecher_3D/waveguide-aktiv-model.js": {
-      "source_sha256": "8627f33f5a1765268885b5949dd443ea318711330daa05e21b361ec3bf8bf150",
-      "served_sha256": "8627f33f5a1765268885b5949dd443ea318711330daa05e21b361ec3bf8bf150",
-      "bytes": 954534,
-      "gzip_bytes": 729819
+      "source_sha256": "a7dab7eefe38006f74f6dbb7a975c546ea93f43a1108cc01eca652362c547101",
+      "served_sha256": "a7dab7eefe38006f74f6dbb7a975c546ea93f43a1108cc01eca652362c547101",
+      "bytes": 1371278,
+      "gzip_bytes": 1050262
     },
     "Lautsprecher_3D/waveguide-coating.js": {
       "source_sha256": "7ada891ac3d8890fe879d7b7dbad27f1e5192fbd7022eb873b74c3e74888e6e9",
@@ -597,5 +597,5 @@
       "gzip_bytes": 3226
     }
   },
-  "encrypted_bytes": 331395729
+  "encrypted_bytes": 331716238
 }
