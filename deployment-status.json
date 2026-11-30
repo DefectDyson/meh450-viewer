@@ -3,8 +3,8 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_hlb9018_aktiv_simulation_20261130",
-  "browser_checks": "Viewer and simulation pages checked headless (Chromium, CDP) before encryption: active variant shows the hlb9 no. 18 horn, simulation-aktiv.html renders 13 charts without errors; encrypted release checked locally behind the password screen; live version check after push.",
+  "status": "live_hlb9018_aktiv_rueckkappe_20261130",
+  "browser_checks": "Viewer checked headless (Chromium, CDP) before encryption: active variant with the hlb9 no. 18 horn, glass view with the grown rear cap, no errors; live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
@@ -13,5 +13,5 @@
   "workflow_run": null,
   "mobile_checks": "This UI/default revision not separately retested on mobile",
   "content_revision": "1ffc569ac6d722e6",
-  "version": "9c1daebd79c7c0b0"
+  "version": "e913d47aabdab6a6"
 }
