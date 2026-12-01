@@ -1,5 +1,5 @@
 {
-  "version": "79c31b1006953bd9",
+  "version": "750a323889cceb66",
   "base": "/meh450-viewer/",
   "files": {
     "Frequenzweiche/MEH450_Einbau_P2.zip": {
@@ -333,10 +333,10 @@
       "gzip_bytes": 15713
     },
     "Lautsprecher_3D/innenleben-aktiv.js": {
-      "source_sha256": "08fb1eec38d15e1fb5d0286d67faa6e5aa678ac6cb68c12a3ce0dc9190dfffe4",
-      "served_sha256": "08fb1eec38d15e1fb5d0286d67faa6e5aa678ac6cb68c12a3ce0dc9190dfffe4",
+      "source_sha256": "2f8e0758af7e1616dd0b4136705ad5bd000b8291dc910fc6db92b302b52bd8ed",
+      "served_sha256": "2f8e0758af7e1616dd0b4136705ad5bd000b8291dc910fc6db92b302b52bd8ed",
       "bytes": 2515369,
-      "gzip_bytes": 868797
+      "gzip_bytes": 868250
     },
     "Lautsprecher_3D/innenleben.js": {
       "source_sha256": "6cfdc1f8098a11ad161c70f88ad51ebe624a790876e3fb27fcec70567e1be206",
@@ -579,10 +579,10 @@
       "gzip_bytes": 17746
     },
     "Lautsprecher_3D/waveguide-aktiv-model.js": {
-      "source_sha256": "e41f6e7b151c3fa7c1d18b4f086803e3a22fb71c4efa2906a1a8f4b17da385aa",
-      "served_sha256": "e41f6e7b151c3fa7c1d18b4f086803e3a22fb71c4efa2906a1a8f4b17da385aa",
-      "bytes": 1379546,
-      "gzip_bytes": 1056800
+      "source_sha256": "f9c6964584f831bd20a563d4355450bbe0fb602d37b1ad3ea3e76cdea95a19ec",
+      "served_sha256": "f9c6964584f831bd20a563d4355450bbe0fb602d37b1ad3ea3e76cdea95a19ec",
+      "bytes": 1372110,
+      "gzip_bytes": 1050345
     },
     "Lautsprecher_3D/waveguide-coating.js": {
       "source_sha256": "7ada891ac3d8890fe879d7b7dbad27f1e5192fbd7022eb873b74c3e74888e6e9",
@@ -597,5 +597,5 @@
       "gzip_bytes": 3226
     }
   },
-  "encrypted_bytes": 331722936
+  "encrypted_bytes": 331715934
 }

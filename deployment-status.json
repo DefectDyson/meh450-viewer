@@ -3,8 +3,8 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_hlb9018_schuerze_20261201",
-  "browser_checks": "Viewer checked headless before encryption: hlb9018 skirt as smooth cone, no errors; live version check after push.",
+  "status": "live_hlb9018_schuerze_glatt_20261201",
+  "browser_checks": "Viewer checked headless before encryption: hlb9018 skirt smooth between two smooth curves, no errors; live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
@@ -13,5 +13,5 @@
   "workflow_run": null,
   "mobile_checks": "This UI/default revision not separately retested on mobile",
   "content_revision": "1ffc569ac6d722e6",
-  "version": "79c31b1006953bd9"
+  "version": "750a323889cceb66"
 }
