@@ -1,7 +1,7 @@
 // Supply this tab's key after a service-worker restart; never persist plaintext assets.
 'use strict';
 (()=>{
-  const VERSION='7b90135f37b96b2c',STORAGE='meh450-key:'+VERSION;
+  const VERSION='79c31b1006953bd9',STORAGE='meh450-key:'+VERSION;
   sessionStorage.removeItem(STORAGE+':opening');
   const url=new URL(location.href);
   if(url.searchParams.has('__access')){url.searchParams.delete('__access');history.replaceState(history.state,'',url.href);}

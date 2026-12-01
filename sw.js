@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='7b90135f37b96b2c',BASE='/meh450-viewer/',CACHE='meh450-encrypted:'+VERSION;
+const VERSION='79c31b1006953bd9',BASE='/meh450-viewer/',CACHE='meh450-encrypted:'+VERSION;
 const keys=new Map();
 // Navigation requests do not consistently expose the previous document's ID
 // (notably in WebKit). A one-use, short-lived ticket transfers only this tab's
