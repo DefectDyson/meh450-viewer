@@ -3,8 +3,8 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_klirr_aktiv_20261201",
-  "browser_checks": "simulation-aktiv.html checked headless before encryption (distortion section, three levels, no errors); live version check after push.",
+  "status": "live_fir_phase_aktiv_20261201",
+  "browser_checks": "simulation-aktiv.html checked headless before encryption (section Phase & Zeit, FIR off/on switch, no errors); live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
@@ -13,5 +13,5 @@
   "workflow_run": null,
   "mobile_checks": "This UI/default revision not separately retested on mobile",
   "content_revision": "1ffc569ac6d722e6",
-  "version": "49ce79b83fab709e"
+  "version": "0c2d15932e75ee1e"
 }
