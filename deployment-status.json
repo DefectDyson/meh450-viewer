@@ -3,15 +3,15 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_faital_hypex_bodenplatte_20261230",
-  "browser_checks": "Same source encrypted with a local test password: login, start and all three rooms passed in headless Firefox, unthrottled and at 2 and 1.2 MB/s; live version check after push.",
+  "status": "live_passiv_standard_laden_bei_bedarf_20261230",
+  "browser_checks": "Same source encrypted with a local test password, real pointer input in headless Firefox: login, early room choice at 2 MB/s, all rooms, veneers, light waveguide, passive/active with glass view; live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
   "source_branch": "main",
   "source_folder": "/",
   "workflow_run": null,
-  "mobile_checks": "Not separately retested on mobile",
-  "content_revision": "20261230",
-  "version": "abdf2c63eda21452"
+  "mobile_checks": "Not tested on a real mobile device",
+  "content_revision": "20261230b",
+  "version": "ba9199868555e41d"
 }
