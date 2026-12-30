@@ -3,8 +3,8 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_passiv_standard_laden_bei_bedarf_20261230",
-  "browser_checks": "Same source encrypted with a local test password, real pointer input in headless Firefox: login, early room choice at 2 MB/s, all rooms, veneers, light waveguide, passive/active with glass view; live version check after push.",
+  "status": "live_aktiv_standard_fir_hypex_20261230",
+  "browser_checks": "This exact package checked with real pointer input in headless Firefox: login, active start, passive/active with glass view, veneer, simulation page with FIR off / in Hypex; rooms incl. early choice at 2 MB/s checked on the preceding build (only simulation-aktiv.html differs); live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
@@ -12,6 +12,6 @@
   "source_folder": "/",
   "workflow_run": null,
   "mobile_checks": "Not tested on a real mobile device",
-  "content_revision": "20261230b",
-  "version": "ba9199868555e41d"
+  "content_revision": "20261230d",
+  "version": "7f8ec4cf3146ae64"
 }
