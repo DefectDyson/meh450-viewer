@@ -3,15 +3,15 @@
   "branch": "main",
   "commit": "",
   "url": "https://defectdyson.github.io/meh450-viewer/",
-  "status": "live_ohne_plateamp_ohne_4ohm_20261202",
-  "browser_checks": "Viewer and simulation pages checked headless before encryption (active rear without plate amp, switch 8 ohm / active, passive page without DSP comparison, no errors); live version check after push.",
+  "status": "live_faital_hypex_bodenplatte_20261230",
+  "browser_checks": "Same source encrypted with a local test password: login, start and all three rooms passed in headless Firefox, unthrottled and at 2 and 1.2 MB/s; live version check after push.",
   "settings_url": "https://github.com/DefectDyson/meh450-viewer/settings/pages",
   "required_source": "Deploy from a branch",
   "published_files_verified": 5,
   "source_branch": "main",
   "source_folder": "/",
   "workflow_run": null,
-  "mobile_checks": "This UI/default revision not separately retested on mobile",
-  "content_revision": "1ffc569ac6d722e6",
-  "version": "2b6e891981252917"
+  "mobile_checks": "Not separately retested on mobile",
+  "content_revision": "20261230",
+  "version": "abdf2c63eda21452"
 }

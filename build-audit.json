@@ -1,5 +1,5 @@
 {
-  "version": "2b6e891981252917",
+  "version": "abdf2c63eda21452",
   "base": "/meh450-viewer/",
   "files": {
     "Frequenzweiche/MEH450_Einbau_P2.zip": {
@@ -249,10 +249,10 @@
       "gzip_bytes": 16152294
     },
     "Lautsprecher_3D/aktiv.js": {
-      "source_sha256": "80b6888b58f1f5c4fed1a48f987fe5adc82b6f7772982674bc574156cfa36d34",
-      "served_sha256": "80b6888b58f1f5c4fed1a48f987fe5adc82b6f7772982674bc574156cfa36d34",
-      "bytes": 14445,
-      "gzip_bytes": 5517
+      "source_sha256": "897f08c3349457cd3755c0bc4c993a447d9fdc38ab8e61b53bc2422f5308555d",
+      "served_sha256": "897f08c3349457cd3755c0bc4c993a447d9fdc38ab8e61b53bc2422f5308555d",
+      "bytes": 23504,
+      "gzip_bytes": 7840
     },
     "Lautsprecher_3D/bass-driver.js": {
       "source_sha256": "347bcb5bbfbca394483289a41f8825790dca26f3e3f6470253f66dc47b0df7f3",
@@ -265,6 +265,12 @@
       "served_sha256": "909c080b9140e8b73293ad236a056476df1219dbda793c611c95ccd64be17cdd",
       "bytes": 10030,
       "gzip_bytes": 4008
+    },
+    "Lautsprecher_3D/bodenplatte.js": {
+      "source_sha256": "9d325f408bb51fcd4cea06c5ae0304226ac98ea8b65b113c08464513e8372ec9",
+      "served_sha256": "9d325f408bb51fcd4cea06c5ae0304226ac98ea8b65b113c08464513e8372ec9",
+      "bytes": 13682,
+      "gzip_bytes": 5137
     },
     "Lautsprecher_3D/cabinet-edges.js": {
       "source_sha256": "998f74b36acfbce8268258bc7a52b4c2707f42007316dfc1d67cf933381ee601",
@@ -302,11 +308,17 @@
       "bytes": 4686967,
       "gzip_bytes": 3600529
     },
+    "Lautsprecher_3D/faital-model.js": {
+      "source_sha256": "4248026b2ced77b4a3341bf65e10b8b9bcc68325a2275bfc302abc2efe2b9139",
+      "served_sha256": "4248026b2ced77b4a3341bf65e10b8b9bcc68325a2275bfc302abc2efe2b9139",
+      "bytes": 832922,
+      "gzip_bytes": 608614
+    },
     "Lautsprecher_3D/floor-rear-arms-model.js": {
-      "source_sha256": "e440080b5a8315699a86a8a356d295e082f3f1eb8054b190a8b4bc1268a56f9f",
-      "served_sha256": "e440080b5a8315699a86a8a356d295e082f3f1eb8054b190a8b4bc1268a56f9f",
-      "bytes": 3070531,
-      "gzip_bytes": 826827
+      "source_sha256": "3eddc164d3d4c31fa89ddea0b4968fddf127ee1759f879b1d76c1a22071b4255",
+      "served_sha256": "3eddc164d3d4c31fa89ddea0b4968fddf127ee1759f879b1d76c1a22071b4255",
+      "bytes": 3859664,
+      "gzip_bytes": 1115535
     },
     "Lautsprecher_3D/floor-rear-arms.js": {
       "source_sha256": "7f093eb70c09511f4130a7086058939c03323617ef13a4817cdb738cd3bfe4fe",
@@ -321,28 +333,34 @@
       "gzip_bytes": 2798254
     },
     "Lautsprecher_3D/glas.js": {
-      "source_sha256": "aec2870f024e7c1a32ab6d54845de466d3688153dab2c3b04484aefb12e66dd5",
-      "served_sha256": "aec2870f024e7c1a32ab6d54845de466d3688153dab2c3b04484aefb12e66dd5",
-      "bytes": 8980,
-      "gzip_bytes": 3805
+      "source_sha256": "2ddb9856b560cb136abe2412dfd5b0f58c02d3e285b7612042741b82d9eee7da",
+      "served_sha256": "2ddb9856b560cb136abe2412dfd5b0f58c02d3e285b7612042741b82d9eee7da",
+      "bytes": 10817,
+      "gzip_bytes": 4469
+    },
+    "Lautsprecher_3D/hypex-model.js": {
+      "source_sha256": "d7a033a1de0bee4fc284dd27724b3c9531f6c1b3d6ed27b36665bc6f06f0d08a",
+      "served_sha256": "d7a033a1de0bee4fc284dd27724b3c9531f6c1b3d6ed27b36665bc6f06f0d08a",
+      "bytes": 3723089,
+      "gzip_bytes": 2806914
     },
     "Lautsprecher_3D/index.html": {
-      "source_sha256": "38474effe139b86f368f8466112acb322d00d7f6ae839716f8810486e4ce0313",
-      "served_sha256": "75bc6bf2d5cf256a702df7cac683d0c0075482b2423a9680b435239996d68ea2",
-      "bytes": 35166,
-      "gzip_bytes": 15714
+      "source_sha256": "92711d86d28d0484f8a6c19c2fd8150b8e9aac8ca18bd2d9de34967c80fbed20",
+      "served_sha256": "074fefff4bec5db7dab64d91a967d71f93a44f26a04c535be6e814deace546c2",
+      "bytes": 37165,
+      "gzip_bytes": 16207
     },
     "Lautsprecher_3D/innenleben-aktiv.js": {
-      "source_sha256": "2f8e0758af7e1616dd0b4136705ad5bd000b8291dc910fc6db92b302b52bd8ed",
-      "served_sha256": "2f8e0758af7e1616dd0b4136705ad5bd000b8291dc910fc6db92b302b52bd8ed",
-      "bytes": 2515369,
-      "gzip_bytes": 868250
+      "source_sha256": "abfa43387f6488fd44de524c4315df5f0b9e592d610fd1aee57b78cd38cebf88",
+      "served_sha256": "abfa43387f6488fd44de524c4315df5f0b9e592d610fd1aee57b78cd38cebf88",
+      "bytes": 1879509,
+      "gzip_bytes": 702883
     },
     "Lautsprecher_3D/innenleben.js": {
-      "source_sha256": "6cfdc1f8098a11ad161c70f88ad51ebe624a790876e3fb27fcec70567e1be206",
-      "served_sha256": "6cfdc1f8098a11ad161c70f88ad51ebe624a790876e3fb27fcec70567e1be206",
-      "bytes": 2377752,
-      "gzip_bytes": 806550
+      "source_sha256": "60c84a42fbf5615a59e9e5f7f73aef8d9037f4bcf5a7b0d077b0fed9d8292680",
+      "served_sha256": "60c84a42fbf5615a59e9e5f7f73aef8d9037f4bcf5a7b0d077b0fed9d8292680",
+      "bytes": 2895685,
+      "gzip_bytes": 989783
     },
     "Lautsprecher_3D/konstruktion/Front_Sandwich_S1.pdf": {
       "source_sha256": "6ae3496b2934499ed82180e8f559372944351d67b09f42d8527a4a8970b92ede",
@@ -429,10 +447,10 @@
       "gzip_bytes": 6531
     },
     "Lautsprecher_3D/model.js": {
-      "source_sha256": "abf9a957ba56d9100c4c01f5dfc02d36e9a7a0012669aa97a914a90ff714981b",
-      "served_sha256": "abf9a957ba56d9100c4c01f5dfc02d36e9a7a0012669aa97a914a90ff714981b",
-      "bytes": 5414081,
-      "gzip_bytes": 4137604
+      "source_sha256": "749d420844a640040d8d9af55b7db12c8d76e9439cbc30ad192a2ae1042a0fe3",
+      "served_sha256": "749d420844a640040d8d9af55b7db12c8d76e9439cbc30ad192a2ae1042a0fe3",
+      "bytes": 6222521,
+      "gzip_bytes": 4756527
     },
     "Lautsprecher_3D/panini.js": {
       "source_sha256": "c15ae0f4feab31b623367ddd55cc915fead100d2dd8a48e1d3480192bb7f0fe5",
@@ -453,22 +471,22 @@
       "gzip_bytes": 719
     },
     "Lautsprecher_3D/simulation-aktiv.html": {
-      "source_sha256": "d3ae344f8b3dd686918846ca7b4ba9ff7840c88b708efc3f68caddb38bf8f03a",
-      "served_sha256": "61662098abbfc62fd47e2ab0c369bdc4cb39bc1995d3d27314f69ccf36a1e98e",
-      "bytes": 948537,
-      "gzip_bytes": 386247
+      "source_sha256": "06f4f15e365802c22fb87a1b0165c7a23dbc19187ef0f6168f82ed18141172f4",
+      "served_sha256": "16f240fbd76448928ef880f39d8f0d0384fe3dde32e20f8c1b8c14864ec03208",
+      "bytes": 957700,
+      "gzip_bytes": 388338
     },
     "Lautsprecher_3D/simulation.html": {
-      "source_sha256": "c89b43a56854d5c27324826abdb86455c8fad2745284a4e9a1e0bb8526b297fd",
-      "served_sha256": "122173af4f1a8491250726dba2e69ec9158fbb3fcc2a7190d79bde373c69a256",
-      "bytes": 938367,
-      "gzip_bytes": 375135
+      "source_sha256": "f96c81e73c4375eff3a92e3a79037927a2a0129654ea459eb1964de27bc343f7",
+      "served_sha256": "fcb79f2e7a981feefb00229f733aa177464aa23c699a9cff04a5d24ec444876c",
+      "bytes": 939991,
+      "gzip_bytes": 375810
     },
     "Lautsprecher_3D/sockel.js": {
-      "source_sha256": "2deb59e7af078c155c17c274878fe92ce55905ddc7ae20bd1e15e33e2841695e",
-      "served_sha256": "2deb59e7af078c155c17c274878fe92ce55905ddc7ae20bd1e15e33e2841695e",
-      "bytes": 12032,
-      "gzip_bytes": 4834
+      "source_sha256": "86f9cfcaf5051dd091fd360fefe3995e71e3b9f039657496206c2b807f5b4f57",
+      "served_sha256": "86f9cfcaf5051dd091fd360fefe3995e71e3b9f039657496206c2b807f5b4f57",
+      "bytes": 13597,
+      "gzip_bytes": 5471
     },
     "Lautsprecher_3D/spikes.js": {
       "source_sha256": "8a3b04faf90d45731140cc426b6662a486ca952f8577aa28cc27377ef6e8e70e",
@@ -537,10 +555,10 @@
       "gzip_bytes": 3979011
     },
     "Lautsprecher_3D/umgebung.js": {
-      "source_sha256": "7a95554aefaa519e94525a396227a383a58c8349338ad7770bd6de17606c55c9",
-      "served_sha256": "7a95554aefaa519e94525a396227a383a58c8349338ad7770bd6de17606c55c9",
-      "bytes": 32177,
-      "gzip_bytes": 11288
+      "source_sha256": "4d8e1b44c9dfa0dc2fcba886d77a77c54dce0424a2c516d6d48fc967f287c752",
+      "served_sha256": "4d8e1b44c9dfa0dc2fcba886d77a77c54dce0424a2c516d6d48fc967f287c752",
+      "bytes": 32361,
+      "gzip_bytes": 11354
     },
     "Lautsprecher_3D/vendor/THREE-LICENSE.txt": {
       "source_sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
@@ -567,16 +585,16 @@
       "gzip_bytes": 5915
     },
     "Lautsprecher_3D/viewer.js": {
-      "source_sha256": "a61e0fcc734976c23005123363022137b0861ce706465274e913bc9b0d7e48d4",
-      "served_sha256": "a61e0fcc734976c23005123363022137b0861ce706465274e913bc9b0d7e48d4",
-      "bytes": 56767,
-      "gzip_bytes": 17746
+      "source_sha256": "46d96a75b4bf4f8be924b6374f81760ced4ee169d9b19401b2e3ee262bd76209",
+      "served_sha256": "46d96a75b4bf4f8be924b6374f81760ced4ee169d9b19401b2e3ee262bd76209",
+      "bytes": 59296,
+      "gzip_bytes": 18433
     },
     "Lautsprecher_3D/waveguide-aktiv-model.js": {
-      "source_sha256": "f9c6964584f831bd20a563d4355450bbe0fb602d37b1ad3ea3e76cdea95a19ec",
-      "served_sha256": "f9c6964584f831bd20a563d4355450bbe0fb602d37b1ad3ea3e76cdea95a19ec",
-      "bytes": 1372110,
-      "gzip_bytes": 1050345
+      "source_sha256": "517cb9cd194b6160afa12f89cf51e1e763ef236c25e3a1994ba6adb8677fff1e",
+      "served_sha256": "517cb9cd194b6160afa12f89cf51e1e763ef236c25e3a1994ba6adb8677fff1e",
+      "bytes": 6571850,
+      "gzip_bytes": 5025235
     },
     "Lautsprecher_3D/waveguide-coating.js": {
       "source_sha256": "7ada891ac3d8890fe879d7b7dbad27f1e5192fbd7022eb873b74c3e74888e6e9",
@@ -591,5 +609,5 @@
       "gzip_bytes": 3226
     }
   },
-  "encrypted_bytes": 331356465
+  "encrypted_bytes": 339685237
 }
